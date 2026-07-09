@@ -1,0 +1,62 @@
+# Palau Data Entry Assessment Platform (DEAP)
+
+Documentation-first engineering repository for the Palau Data Entry Assessment Platform.
+
+DEAP is a web-based volunteer qualification and training platform that assesses, qualifies, trains, and certifies volunteers for production Salesforce data entry through realistic simulations, measurable assessments, gamification, and structured training.
+
+## Repository Governance
+
+- **Documentation is the source of truth.** Markdown specifications define business rules.
+- **Code must never contradict the documentation.**
+- Documents must be read and followed in numerical dependency order before implementation.
+
+## Document Index
+
+| # | Document | Status |
+| --- | --- | --- |
+| 00 | [Project Charter](00_Project_Charter_v1.0.md) | Complete |
+| 01 | [Requirements Consolidation](01_Requirements_Consolidation.md) | Complete |
+| 02 | [Domain Model](02_Domain_Model.md) | Complete |
+| 03 | [Data Dictionary](03_Data_Dictionary.md) | Complete |
+| 04 | [Functional Specification](04_Functional_Specification.md) | Complete |
+| 05 | [UX/UI Specification](05_UX_UI_Specification.md) | Complete |
+| 06 | [Design System](06_Design_System.md) | Complete |
+| 07 | [Database Design](07_Database_Design.md) | Complete |
+| 08 | [API Specification](08_API_Specification.md) | Complete |
+| 09 | [Assessment Engine](09_Assessment_Engine.md) | Complete |
+| 10 | [Template Engine](10_Template_Engine.md) | Complete |
+| 11 | [Gamification Engine](11_Gamification_Engine.md) | Complete |
+| 12 | [Training Module](12_Training_Module.md) | Complete |
+| 13 | Admin Portal | Pending |
+| 14 | Analytics and Reporting | Pending |
+| 15 | Security and Permissions | Pending |
+| 16 | AI Context Pack | Pending |
+| 17 | Final AI Build Prompt | Pending |
+
+## Supporting Documents
+
+| Document | Purpose |
+| --- | --- |
+| [DEAP Project Handover Pack](DEAP_Project_Handover_Pack.md) | Master source-of-truth handover for design decisions |
+| [CHANGELOG.md](CHANGELOG.md) | Repository change history |
+| [PROJECT_STATE.md](PROJECT_STATE.md) | Current documentation and implementation status |
+
+## Core Workflow
+
+1. Volunteer registers and completes five sequential assessment missions.
+2. Automatic scoring produces pass/fail; Admin approval is required for qualification.
+3. Training unlocks only after qualification.
+4. Certificate is issued by Admin only after training completion.
+5. Gamification motivates without altering scoring or qualification rules.
+
+## Primary Audience
+
+- AI coding platforms
+- Software engineers
+- QA engineers
+- Product owners
+- Administrators
+
+## License
+
+See repository owner for licensing terms.
