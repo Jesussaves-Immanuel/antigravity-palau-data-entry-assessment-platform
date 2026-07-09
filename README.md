@@ -4,6 +4,16 @@ Documentation-first engineering repository for the Palau Data Entry Assessment P
 
 DEAP is a web-based volunteer qualification and training platform that assesses, qualifies, trains, and certifies volunteers for production Salesforce data entry through realistic simulations, measurable assessments, gamification, and structured training.
 
+## Repository Structure
+
+- docs/ - authoritative project specifications and supporting documentation
+- app/ - application implementation workspace
+- assets/ - static assets and design resources
+- prompts/ - prompt templates and AI workflow helpers
+- AI_CONTEXT.md - AI-facing repository context summary
+- AI_INSTRUCTIONS.md - implementation instructions for AI agents
+- PROJECT_STATE.md - current repository and documentation status
+
 ## Repository Governance
 
 - **Documentation is the source of truth.** Markdown specifications define business rules.
@@ -14,31 +24,31 @@ DEAP is a web-based volunteer qualification and training platform that assesses,
 
 | # | Document | Status |
 | --- | --- | --- |
-| 00 | [Project Charter](00_Project_Charter_v1.0.md) | Complete |
-| 01 | [Requirements Consolidation](01_Requirements_Consolidation.md) | Complete |
-| 02 | [Domain Model](02_Domain_Model.md) | Complete |
-| 03 | [Data Dictionary](03_Data_Dictionary.md) | Complete |
-| 04 | [Functional Specification](04_Functional_Specification.md) | Complete |
-| 05 | [UX/UI Specification](05_UX_UI_Specification.md) | Complete |
-| 06 | [Design System](06_Design_System.md) | Complete |
-| 07 | [Database Design](07_Database_Design.md) | Complete |
-| 08 | [API Specification](08_API_Specification.md) | Complete |
-| 09 | [Assessment Engine](09_Assessment_Engine.md) | Complete |
-| 10 | [Template Engine](10_Template_Engine.md) | Complete |
-| 11 | [Gamification Engine](11_Gamification_Engine.md) | Complete |
-| 12 | [Training Module](12_Training_Module.md) | Complete |
-| 13 | [Admin Portal](13_Admin_Portal.md) | Complete |
-| 14 | [Analytics and Reporting](14_Analytics_and_Reporting.md) | Complete |
-| 15 | [Security and Permissions](15_Security_and_Permissions.md) | Complete |
-| 16 | [AI Context Pack](16_AI_Context_Pack.md) | Complete |
-| 17 | [Final AI Build Prompt](17_Final_AI_Build_Prompt.md) | Complete |
+| 00 | [Project Charter](docs/00_Project_Charter_v1.0.md) | Complete |
+| 01 | [Requirements Consolidation](docs/01_Requirements_Consolidation.md) | Complete |
+| 02 | [Domain Model](docs/02_Domain_Model.md) | Complete |
+| 03 | [Data Dictionary](docs/03_Data_Dictionary.md) | Complete |
+| 04 | [Functional Specification](docs/04_Functional_Specification.md) | Complete |
+| 05 | [UX/UI Specification](docs/05_UX_UI_Specification.md) | Complete |
+| 06 | [Design System](docs/06_Design_System.md) | Complete |
+| 07 | [Database Design](docs/07_Database_Design.md) | Complete |
+| 08 | [API Specification](docs/08_API_Specification.md) | Complete |
+| 09 | [Assessment Engine](docs/09_Assessment_Engine.md) | Complete |
+| 10 | [Template Engine](docs/10_Template_Engine.md) | Complete |
+| 11 | [Gamification Engine](docs/11_Gamification_Engine.md) | Complete |
+| 12 | [Training Module](docs/12_Training_Module.md) | Complete |
+| 13 | [Admin Portal](docs/13_Admin_Portal.md) | Complete |
+| 14 | [Analytics and Reporting](docs/14_Analytics_and_Reporting.md) | Complete |
+| 15 | [Security and Permissions](docs/15_Security_and_Permissions.md) | Complete |
+| 16 | [AI Context Pack](docs/16_AI_Context_Pack.md) | Complete |
+| 17 | [Final AI Build Prompt](docs/17_Final_AI_Build_Prompt.md) | Complete |
 
 ## Supporting Documents
 
 | Document | Purpose |
 | --- | --- |
-| [DEAP Project Handover Pack](DEAP_Project_Handover_Pack.md) | Master source-of-truth handover for design decisions |
-| [CHANGELOG.md](CHANGELOG.md) | Repository change history |
+| [DEAP Project Handover Pack](docs/DEAP_Project_Handover_Pack.md) | Master source-of-truth handover for design decisions |
+| [CHANGELOG.md](docs/CHANGELOG.md) | Repository change history |
 | [PROJECT_STATE.md](PROJECT_STATE.md) | Current documentation and implementation status |
 
 ## Core Workflow
