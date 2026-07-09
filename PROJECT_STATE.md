@@ -25,11 +25,11 @@ Implementation has not started. All business rules are defined in Markdown speci
 | 10 Template Engine | `10_Template_Engine.md` | Complete | 1.0 |
 | 11 Gamification Engine | `11_Gamification_Engine.md` | Complete | 1.0 |
 | 12 Training Module | `12_Training_Module.md` | Complete | 1.0 |
-| 13 Admin Portal | `13_Admin_Portal.md` | Not started | — |
-| 14 Analytics and Reporting | `14_Analytics_and_Reporting.md` | Not started | — |
-| 15 Security and Permissions | `15_Security_and_Permissions.md` | Not started | — |
-| 16 AI Context Pack | `16_AI_Context_Pack.md` | Not started | — |
-| 17 Final AI Build Prompt | `17_Final_AI_Build_Prompt.md` | Not started | — |
+| 13 Admin Portal | `13_Admin_Portal.md` | Complete | 1.0 |
+| 14 Analytics and Reporting | `14_Analytics_and_Reporting.md` | Complete | 1.0 |
+| 15 Security and Permissions | `15_Security_and_Permissions.md` | Complete | 1.0 |
+| 16 AI Context Pack | `16_AI_Context_Pack.md` | Not started | N/A |
+| 17 Final AI Build Prompt | `17_Final_AI_Build_Prompt.md` | Not started | N/A |
 
 ## Repository Meta Files
 
@@ -41,7 +41,7 @@ Implementation has not started. All business rules are defined in Markdown speci
 
 ## Next Document
 
-**13_Admin_Portal.md** — Admin Portal operational specification for volunteer management, review queues, content administration, and audit visibility.
+**16_AI_Context_Pack.md** - AI context pack for implementation agents, summarizing canonical project rules, source-of-truth documents, build order, and non-negotiable engineering constraints.
 
 ## Implementation Status
 
