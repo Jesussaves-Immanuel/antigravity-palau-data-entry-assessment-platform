@@ -12,6 +12,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - `14_Analytics_and_Reporting.md` - implementation-ready specification for metrics, reporting, dashboard analytics, data freshness, permissions, and read-only analytics boundaries.
 - `13_Admin_Portal.md` - implementation-ready specification for Admin and Admin Assistant operations, review queues, volunteer management, content administration, certification queues, and audit visibility.
 - `12_Training_Module.md` - implementation-ready specification for post-qualification training, progress tracking, live sessions, and certification eligibility gates.
+- `16_AI_Context_Pack.md` - implementation guide for AI agents, source-of-truth hierarchy, workflow summary, guardrails, and build sequence.
+- `17_Final_AI_Build_Prompt.md` - execution-ready build brief for implementing the documented DEAP platform.
 - `README.md` - repository overview, governance rules, and document index.
 - `CHANGELOG.md` - repository change history.
 - `PROJECT_STATE.md` - current documentation completion status.

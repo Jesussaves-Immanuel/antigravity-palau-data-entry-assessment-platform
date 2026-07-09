@@ -30,8 +30,8 @@ DEAP is a web-based volunteer qualification and training platform that assesses,
 | 13 | [Admin Portal](13_Admin_Portal.md) | Complete |
 | 14 | [Analytics and Reporting](14_Analytics_and_Reporting.md) | Complete |
 | 15 | [Security and Permissions](15_Security_and_Permissions.md) | Complete |
-| 16 | AI Context Pack | Pending |
-| 17 | Final AI Build Prompt | Pending |
+| 16 | [AI Context Pack](16_AI_Context_Pack.md) | Complete |
+| 17 | [Final AI Build Prompt](17_Final_AI_Build_Prompt.md) | Complete |
 
 ## Supporting Documents
 
