@@ -1,0 +1,31 @@
+PLANS ON THE LGF DATA ENTRY TEST APP
+
+1. Let the gamified app ask questions asked on the data entry form and log it into a database
+Attach google forms questions and ask Esther if she wants more question added, she will have need answers to.
+
+2. Copies the salesforce interface with its multi-paged User interfaces and time the user going through the test, checks for accuracy in typing. Provides dummy pictures of the card with information already on it (10 or 20 of them for testing). Whether digitally created dummy test pictures of the card or scanned handwritten ones for realism. 
+
+3. Mimic excel sheet and make Data Entry volunteers go through a timed and accuracy-checking test with dummy data. 
+
+4. Make them go through all the test that Esther typically takes them through.
+
+Make the app responsive to mobile devices like tablet or phones.
+
+5. Should allow user to signup and login with needed credentials.
+
+6. Should have an analytics dashboard to choose volunteers from.
+
+
+
+PALAU FESTIVAL WEBAPP
+
+1. Has a centralized app that have different branches - 
+-for admin: Attendance recording, Contact databases creation (forms or web  app like input pages that stores in database and created visualized database). File creation and management. Reminders OR Alarm Meeting scheduler (admin side and open to the whole team. Public reminders. Todo list dashboard with template. 
+-logistics: stocks taking, record keeping, vendor list or details dashboards
+-church relations: Database to have details of people, Zoning and mapping ability, notifier
+-coordinators: ability to edit letters, convert documents, bulk SMS sending
+- Social media: Photos and media repository with authentication and user rights(like google drive and another in addition like these landing webapps that shows the pictures as gallery, posting reminders. 
+
+2. Team chat and coordination, Public Team announcement.
+3. Salesforce functionalities or API connection.
+4. Registration Dashbaord: People can register and show interest in events. Like the form on the website- A click button that counts people who are interested as 
