@@ -1,0 +1,9 @@
+---
+applyTo: "**/*"
+---
+
+# DEAP Project Rules
+
+- Keep documentation aligned with implementation.
+- Preserve the project charter and requirements context.
+- Prefer clear, maintainable structure over quick hacks.

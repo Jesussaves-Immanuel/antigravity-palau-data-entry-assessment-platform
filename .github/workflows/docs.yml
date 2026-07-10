@@ -1,0 +1,14 @@
+name: Docs
+
+on:
+  push:
+    paths:
+      - 'docs/**'
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder docs build
+        run: echo "Docs workflow placeholder"
